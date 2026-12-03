@@ -58,7 +58,7 @@ Open `index.html` in your browser or use VS Code Live Server.
 
 ## Links
 
-- Live Portfolio: https://basim-27.netlify.app/
+- Live Portfolio: muhammadbasim.netlify.app/
 - GitHub Profile: https://github.com/basim-27
 - Repository: https://github.com/basim-27/portfolio
 - Instagram: https://www.instagram.com/_basim_27/
